@@ -18,8 +18,8 @@ Compares ARIMA, Prophet, and LSTM forecasts of daily electricity demand in the P
 ## Getting Started
 
 ```bash
-git clone https://github.com/Nandhu0107/energy-demand-forecasting.git
-cd energy-demand-forecasting
+git clone https://github.com/Nandhu0107/Energy-demand-forecasting.git
+cd Energy-demand-forecasting
 python -m venv .venv
 ```
 
