@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv*/
+env/
+.env
+.vscode/
+.idea/
+PJME_hourly.csv
+clean_daily.csv
